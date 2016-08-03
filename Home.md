@@ -1,4 +1,4 @@
-Major Languages
-Minor Languages
-Markup Languages
-Standards & Protocols
+# Major Languages
+# Minor Languages
+# Markup Languages
+# Standards & Protocols
