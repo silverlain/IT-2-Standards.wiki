@@ -1,3 +1,6 @@
+# [August 2016] Web Services Description Language (WSDL)
+An XML-based interface definition language that is used for describing the functionality offered by a web service. It is also used to for any specific WSDL description of a web service (also referred to as a WSDL file), which provides a machine-readable description of how the service can be called, what parameters it expects, and what data structures it returns.
+
 # [August 2016] Extensible Markup Language (XML)
 A markup language that defines a set of rules for encoding documents in a format that is both human-readable and machine-readable, emphasizing simplicity, generality, and usability across the internet. XML is a textual data format with strong support via Unicode for different human languages. Although the design of XML focuses on documents, the language is widely used in the representation of arbitrary data structures such as those used in web services. Several schema systems exist to aid in the definition of XML-based languages, while programmers have developed many APIs to aid in the processing of XML data and it has come into common use for the interchange of data over the internet.
 
