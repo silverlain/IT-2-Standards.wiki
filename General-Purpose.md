@@ -5,3 +5,7 @@
 # [August 2016] C++
 
 # [August 2016] C
+
+# [August 2016] Python
+
+# [August 2016] Ruby
