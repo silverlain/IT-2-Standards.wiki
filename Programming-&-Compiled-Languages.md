@@ -8,5 +8,3 @@ A general-purpose language that is concurrent, class-based, object-oriented, and
 # [August 2016] C
 
 # [August 2016] Python
-
-# [August 2016] Ruby
