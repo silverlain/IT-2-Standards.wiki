@@ -1,6 +1,3 @@
-# [August 2016] JavaScript Object Notation (JSON)
-An open-standard syntax format that uses human-readable text to transmit data objects consisting of attribute-value pairs. Is the most common data format used for asynchronous browser/server communication (AJAJ), largely replacing XML which is used by AJAX. Advantages of JSON over XML is that it is a valid subset of JavaScript, Python, and YAML, parsing JSON is generally faster than XML parsing, JSON is a more compact format and less verbose than XML resulting in less network overhead, it is easier to work with in some languages such as JavaScript, Python, and PHP, and it is able to represent complex data types and structures better than XML. Is a language-independent format deriving from JavaScript but can be generated and parsed by many programming languages. Its file name extension is .json.
-
 # [August 2016] Simple Object Access Protocol (SOAP)
 A protocol specification for exchanging structured information in the implementation of web services. It uses XML Information Set for its message format and relies on application layer protocols such as HTTP or SMTP for message negotiation and transmission.
 
