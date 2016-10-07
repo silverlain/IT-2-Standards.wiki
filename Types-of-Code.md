@@ -12,4 +12,4 @@ Code written in a language like C#, VB.NET, or Java which is executed in a virtu
 
 
 # [September 2016] Assembly Code
-Code written for an assembler to turn into byte-code (assembler is not a compiler since transformation is 1-1, but somewhat analagous). If unmanaged, results in machine code. If managed, results in spe ecial byte-code language such as Common Intermediate Language (CIL) in .NET, or Java byte-code in Java.
+Code written for an assembler to turn into byte-code (an assembler is not a compiler since transformation is 1-1, but the process is somewhat analagous). If unmanaged, results in machine code. If managed, results in spe ecial byte-code language such as Common Intermediate Language (CIL) in .NET, or Java byte-code in Java.
